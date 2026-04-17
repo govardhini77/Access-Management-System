@@ -1,0 +1,32 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>Employee Profile</title>
+    <style>
+        @import url('https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;600&display=swap');
+        body { font-family: 'Poppins', sans-serif; background-color: #f8f9fa; display: flex; justify-content: center; align-items: center; min-height: 100vh; }
+        .card { background: white; padding: 40px; border-radius: 20px; box-shadow: 0 10px 30px rgba(0,0,0,0.1); text-align: center; max-width: 450px; }
+        h1 { margin-bottom: 10px; color: #2c3e50; }
+        p { color: #6c757d; margin-bottom: 20px; }
+        .user-id { background-color: #e9ecef; color: #495057; padding: 10px 20px; border-radius: 8px; font-size: 1.2em; font-weight: 600; display: inline-block; margin-bottom: 20px; }
+        img { max-width: 100%; border-radius: 10px; margin-top: 10px; background: white; padding: 10px; box-shadow: 0 0 10px rgba(0,0,0,0.1); }
+        .btn { display: inline-block; margin: 10px 5px; padding: 12px 25px; background: #007bff; color: white; text-decoration: none; border-radius: 8px; font-size: 1em; }
+        .btn.download { background: #28a745; }
+        .btn.disabled { background: #6c757d; cursor: not-allowed; }
+    </style>
+</head>
+<body>
+    <div class="card">
+        <h1>{{ user.name }}</h1>
+        <p>Employee ID:</p>
+        <div class="user-id">{{ user.id }}</div>
+        <p>This is the unique QR code for office entry. Please save it.</p>
+        <img src="{{ url_for('static', filename='qrcodes/' + user.id + '.png') }}" alt="QR Code">
+        <div>
+            <a href="{{ url_for('static', filename='qrcodes/' + user.id + '.png') }}" download class="btn download">Download QR Code</a>
+        </div>
+        <a href="{{ url_for('admin_dashboard') }}" class="btn">Back to Dashboard</a>
+    </div>
+</body>
+</html> 

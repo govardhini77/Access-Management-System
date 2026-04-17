@@ -1,0 +1,135 @@
+{
+    "JQ93C": {
+        "id": "JQ93C",
+        "name": "Afrid",
+        "email": "vineshreddy987@gmail.com",
+        "face_enrolled": true,
+        "barcode_path": "static/barcodes/JQ93C.png"
+    },
+    "8UFI4": {
+        "id": "8UFI4",
+        "name": "monesh",
+        "email": "afridbashask40@gmail.com",
+        "face_enrolled": true,
+        "barcode_path": "static/barcodes/8UFI4.png"
+    },
+    "2XQMY": {
+        "id": "2XQMY",
+        "name": "Amruth",
+        "email": "aerhfdagfs@gmail.com",
+        "face_enrolled": true,
+        "barcode_path": "static/barcodes/2XQMY.png"
+    },
+    "E7PSA": {
+        "id": "E7PSA",
+        "name": "monesh",
+        "email": "afridbasha711@gmail.com",
+        "face_enrolled": false,
+        "barcode_path": "static/barcodes/E7PSA.png"
+    },
+    "1MBPB": {
+        "id": "1MBPB",
+        "name": "ajssfvh",
+        "email": "laashdfblsjdl@gmail.com",
+        "face_enrolled": false,
+        "barcode_path": "static/barcodes/1MBPB.png"
+    },
+    "01PZW": {
+        "id": "01PZW",
+        "name": "kafka",
+        "email": "akkjjfbaksb@gmail.com",
+        "face_enrolled": false,
+        "barcode_path": "static/barcodes/01PZW.png"
+    },
+    "KHLVC": {
+        "id": "KHLVC",
+        "name": "giri",
+        "email": "ahfvhafvha@gmail.com",
+        "face_enrolled": false,
+        "barcode_path": "static/barcodes/KHLVC.png"
+    },
+    "C4KX7": {
+        "id": "C4KX7",
+        "name": "afsas",
+        "face_enrolled": false,
+        "barcode_path": "static/barcodes/C4KX7.png"
+    },
+    "DHB4F": {
+        "id": "DHB4F",
+        "name": "Afrid ",
+        "email": "vineshreddy987@gmail.com",
+        "face_enrolled": true,
+        "created_at": "2025-08-07T07:30:48.154360",
+        "barcode_path": "static/barcodes/DHB4F.png"
+    },
+    "Z390V": {
+        "id": "Z390V",
+        "name": "wkENLKE",
+        "email": "kfmewk@gmail.com",
+        "face_enrolled": false,
+        "created_at": "2025-08-07T08:48:00.707102",
+        "barcode_path": "static/barcodes/Z390V.png"
+    },
+    "GT7AB": {
+        "id": "GT7AB",
+        "name": "ehathh",
+        "email": "snowziya547@gmail.com",
+        "face_enrolled": true,
+        "barcode_path": "static/barcodes/GT7AB.png",
+        "created_at": "2025-08-07T09:12:48.226669"
+    },
+    "VJSGP": {
+        "id": "VJSGP",
+        "name": "Sg",
+        "email": "99220041871@klu.ac.in",
+        "face_enrolled": true,
+        "barcode_path": "static/barcodes/VJSGP.png",
+        "created_at": "2025-08-07T09:13:46.467319"
+    },
+    "285H4": {
+        "id": "285H4",
+        "name": "ehath",
+        "email": "kfmewkkk@gmail.com",
+        "department": "ece",
+        "position": "asfsd",
+        "face_enrolled": false,
+        "barcode_path": "static/barcodes/285H4.png",
+        "created_at": "2025-08-07T09:48:47.489565"
+    },
+    "JRHX7": {
+        "id": "JRHX7",
+        "name": "ehathse",
+        "email": "992200414das78@klu.ac.in",
+        "department": "cse",
+        "position": "asfsd",
+        "face_enrolled": false,
+        "barcode_path": "static/barcodes/JRHX7.png",
+        "created_at": "2025-08-07T09:58:39.842183"
+    },
+    "X17IR": {
+        "id": "X17IR",
+        "name": "Afrid Sk",
+        "email": "992200414ds78@klu.ac.in",
+        "department": "cse",
+        "position": "hr",
+        "face_enrolled": true,
+        "barcode_path": "static/barcodes/X17IR.png",
+        "created_at": "2025-08-07T09:59:32.485313"
+    },
+    "NQ6DI": {
+        "id": "NQ6DI",
+        "name": "akjsbbfkjabd",
+        "email": "jasgha@gmail.com",
+        "face_enrolled": true,
+        "barcode_path": "static/barcodes/NQ6DI.png",
+        "created_at": "2025-08-07T14:35:13.751847"
+    },
+    "UMR1E": {
+        "id": "UMR1E",
+        "name": "yash",
+        "email": "ajdbsdb@gmail.com",
+        "face_enrolled": false,
+        "barcode_path": "static/barcodes/UMR1E.png",
+        "created_at": "2025-08-07T17:08:30.199097"
+    }
+}

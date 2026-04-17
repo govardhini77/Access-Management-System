@@ -1,0 +1,20 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>Office Access Terminal</title>
+    <style>
+        @import url('https://fonts.googleapis.com/css2?family=Roboto:wght@300;400;500&display=swap');
+        body { font-family: 'Roboto', sans-serif; background-color: #1d1d1d; color: white; display: flex; flex-direction: column; justify-content: center; align-items: center; min-height: 100vh; margin: 0; }
+        h1 { font-weight: 300; font-size: 2.5em; margin-bottom: 30px; height: 40px; transition: color 0.5s ease; }
+        .video-container { border: 8px solid #333; border-radius: 15px; overflow: hidden; box-shadow: 0 0 60px rgba(0,0,0,0.7); width: 800px; height: 600px; position: relative; }
+        #video-feed { width: 100%; height: 100%; object-fit: cover; }
+    </style>
+</head>
+<body>
+    <h1>Show QR Code to Camera</h1>
+    <div class="video-container">
+        <img id="video-feed" src="{{ url_for('verify_qr_face_feed') }}">
+    </div>
+</body>
+</html>

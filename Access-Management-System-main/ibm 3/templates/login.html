@@ -1,0 +1,23 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>Office Access System</title>
+    <style>
+        @import url('https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;600&display=swap');
+        body { font-family: 'Poppins', sans-serif; background-color: #f0f2f5; display: flex; justify-content: center; align-items: center; min-height: 100vh; }
+        .login-box { background: white; padding: 50px; border-radius: 15px; box-shadow: 0 15px 35px rgba(0,0,0,0.1); text-align: center; width: 400px; }
+        h1 { font-weight: 600; margin-bottom: 10px; color: #333; }
+        p { color: #888; margin-bottom: 30px; }
+        .btn { display: inline-block; background: #007bff; color: white; padding: 14px; text-decoration: none; border: none; border-radius: 8px; font-size: 1.1em; cursor: pointer; width: 100%; transition: background-color 0.3s; }
+        .btn:hover { background: #0056b3; }
+    </style>
+</head>
+<body>
+    <div class="login-box">
+        <h1>Welcome</h1>
+        <p>Please proceed to the entry terminal.</p>
+        <a href="{{ url_for('verify_qr_face_page') }}" class="btn">Start Entry Process</a>
+    </div>
+</body>
+</html>
